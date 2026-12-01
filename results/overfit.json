@@ -1,0 +1,24 @@
+{
+ "model": "peer",
+ "repo": "(new) lucidrains/PEER-pytorch",
+ "target_repo": "LM_Dec_MoE_PEER",
+ "category": "MoE",
+ "upstream": "lucidrains/PEER-pytorch (MIT)",
+ "unified": [
+  "4096 tiny experts (64x64 product keys), 16 per head, 4 heads, in a causal decoder written here"
+ ],
+ "torch": "2.5.1+cu124",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "stage": "overfit",
+ "started": "2026-11-30 12:44:07",
+ "smoke": false,
+ "first_ce": 5.714123725891113,
+ "last_ce": 0.379123330116272,
+ "passed": true,
+ "pass_loss": 0.5,
+ "steps": 400,
+ "seconds": 5.2,
+ "lr": 0.001,
+ "note": "overfit uses Adam 1e-3 on 4 x 256 bytes; only an implementation check",
+ "bf16": true
+}

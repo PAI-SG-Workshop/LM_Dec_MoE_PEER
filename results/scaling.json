@@ -1,0 +1,83 @@
+{
+ "model": "peer",
+ "repo": "(new) lucidrains/PEER-pytorch",
+ "target_repo": "LM_Dec_MoE_PEER",
+ "category": "MoE",
+ "upstream": "lucidrains/PEER-pytorch (MIT)",
+ "unified": [
+  "4096 tiny experts (64x64 product keys), 16 per head, 4 heads, in a causal decoder written here"
+ ],
+ "torch": "2.5.1+cu124",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "stage": "scaling",
+ "started": "2026-11-30 12:43:07",
+ "smoke": false,
+ "rows": [
+  {
+   "len": 512,
+   "train": {
+    "peak_mb": 186.9,
+    "ms": 5.8,
+    "dtype": "bf16"
+   },
+   "infer": {
+    "peak_mb": 51.5,
+    "ms": 2.2,
+    "dtype": "bf16"
+   }
+  },
+  {
+   "len": 1024,
+   "train": {
+    "peak_mb": 213.2,
+    "ms": 6.7,
+    "dtype": "bf16"
+   },
+   "infer": {
+    "peak_mb": 77.2,
+    "ms": 2.2,
+    "dtype": "bf16"
+   }
+  },
+  {
+   "len": 2048,
+   "train": {
+    "peak_mb": 384.1,
+    "ms": 8.8,
+    "dtype": "bf16"
+   },
+   "infer": {
+    "peak_mb": 122.0,
+    "ms": 3.0,
+    "dtype": "bf16"
+   }
+  },
+  {
+   "len": 4096,
+   "train": {
+    "peak_mb": 737.3,
+    "ms": 17.0,
+    "dtype": "bf16"
+   },
+   "infer": {
+    "peak_mb": 214.7,
+    "ms": 5.9,
+    "dtype": "bf16"
+   }
+  },
+  {
+   "len": 8192,
+   "train": {
+    "peak_mb": 1443.8,
+    "ms": 34.0,
+    "dtype": "bf16"
+   },
+   "infer": {
+    "peak_mb": 400.0,
+    "ms": 12.3,
+    "dtype": "bf16"
+   }
+  }
+ ],
+ "seconds": 2.8
+}
